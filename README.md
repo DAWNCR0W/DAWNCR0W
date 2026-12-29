@@ -4,9 +4,9 @@
 
 **[한국어](https://github.com/DAWNCR0W/DAWNCR0W/blob/main/README.ko.md)** · **[English](https://github.com/DAWNCR0W/DAWNCR0W/blob/main/README.en.md)** · [LinkedIn](https://www.linkedin.com/in/donghyeok-seo/) · [Hugging Face](https://huggingface.co/dawncr0w)
 
-[모빌리전트](https://mobiligent.io/) AI Lab에서 일합니다. 오픈소스 도구를 만들고 ByteRove라는 이름으로 게임을 출시합니다.
+[모빌리전트](https://mobiligent.io/) AI Lab에서 **기술 리드**로 일합니다. 오픈소스 도구를 만들고 ByteRove라는 이름으로 게임을 출시합니다.
 
-I work in the AI Lab at [Mobiligent](https://mobiligent.io/). I also make games as ByteRove and build open-source developer tools.
+I’m a **Technical Lead** in the AI Lab at [Mobiligent](https://mobiligent.io/). I also make games as ByteRove and build open-source developer tools.
 
 | 프로젝트 · Projects | 소개 · Overview |
 | --- | --- |

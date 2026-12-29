@@ -2,7 +2,7 @@
 
 # Donghyeok Seo
 
-**[Mobiligent](https://mobiligent.io/) AI Lab · 대리 (Daeri)** · November 2026 – present
+**[Mobiligent](https://mobiligent.io/) AI Lab · Technical Lead** · November 2026 – present
 
 My background is in iOS development. I’ve written routing software for travelers without a network connection and built apps that let market vendors print orders over Bluetooth.
 
