@@ -1,125 +1,75 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a1c4fd,100:a1c4fd&height=200&section=header&text=Donghyeok%20Seo&fontSize=50&fontAlignY=40&desc=All-Round%20Mobile%20%7C%20Security%20%7C%20Server&descSize=25" />
-</div>
+[Profile home](https://github.com/DAWNCR0W) · [한국어](./README.ko.md) · **English** · [LinkedIn](https://www.linkedin.com/in/donghyeok-seo/) · [Hugging Face](https://huggingface.co/dawncr0w)
 
-<h1 align="center">👋 Hi, I'm Donghyeok Seo!</h1>
-<p align="center">
-  An all-rounder developer focused on iOS, with experiences across mobile, server, and security.<br>
-  I pursue the highest possible UX and technical excellence.
-</p>
+# Donghyeok Seo
 
----
+**[Mobiligent](https://mobiligent.io/) AI Lab · Mobile Engineer (대리)** · November 2026 – present
 
-<p align="center">
-  <a href="https://github.com/DAWNCR0W"><img src="https://img.shields.io/badge/GitHub-DAWNCR0W-181717?style=for-the-badge&logo=github" /></a>
-  <a href="https://www.linkedin.com/in/donghyeok-seo"><img src="https://img.shields.io/badge/LinkedIn-donghyeokseo-0A66C2?style=for-the-badge&logo=linkedin" /></a>
-  <img src="https://komarev.com/ghpvc/?username=DAWNCR0W&color=blue&style=flat-square&label=profile+views"/>
-</p>
+I work primarily on iOS. I’ve written routing software for travelers without a network connection and built apps that let market vendors print orders over Bluetooth.
 
----
+These days I build tools that let AI agents edit documents and interact with apps. I also publish games for iPhone, iPad, and Mac as **ByteRove**.
 
-## 🏢 Company Projects
+## Open source
 
-### <img src="https://img.icons8.com/color/48/000000/apple-app-store--v2.png" width="24"/> AIM – Asset Management App
-- **Role:** Client Lead
-- **Description:** Leading iOS/Android asset management app (no.1 provider in Korea), running and leading actual services and features  
-- [Google Play](https://play.google.com/store/apps/details?id=co.getaim.android&hl=ko&pli=1) / [App Store](https://apps.apple.com/kr/app/%EC%83%81%EC%9C%84-1-%EC%9E%90%EC%82%B0%EA%B4%80%EB%A6%AC-aim/id1054938992)
+### [AFFiNE MCP Server](https://github.com/DAWNCR0W/affine-mcp-server)
 
-### <img src="https://img.icons8.com/color/48/000000/lock-2.png" width="24"/> AppSuit Premium (STEALIEN)
-- iOS security SDK, encryption/decryption, macro prevention, Jenkins CI/CD, multi-platform integration
+I created and maintain a community MCP server for AFFiNE Cloud and self-hosted workspaces. AI assistants can search documents and databases, preview edits, and apply changes. I work with users to reproduce bugs and document fixes and verification steps in the [release notes](https://github.com/DAWNCR0W/affine-mcp-server/releases).
 
-### <img src="https://img.icons8.com/color/48/000000/shop.png" width="24"/> Nolleowayo Market (WIJU)
-- **Role:** Lead iOS development (Objective-C, Swift)
+The package recorded [7,216 downloads on npm](https://api.npmjs.org/downloads/point/2026-11-28:2026-12-27/affine-mcp-server) from November 28 to December 27, 2026.
 
-### <img src="https://img.icons8.com/color/48/000000/web.png" width="24"/> Savezone, OnemoaPoint (Onemoa System)
-- iOS/Android/Flutter/Electron, payment API, socket, server, DB integration
+### [iOS Simulator MCP](https://github.com/DAWNCR0W/ios-simulator-mcp)
 
-### <img src="https://img.icons8.com/color/48/000000/around-the-globe.png" width="24"/> TripAI, KR/JP Travel (NUUA)
-- iOS/Android, offline routing, map/data optimization, multilanguage support
+This Python server connects the macOS Accessibility API and `simctl`. An AI agent can inspect the UI hierarchy in the iOS Simulator, tap buttons, and enter text. It can also wait for a specific element and check its state, so tests can handle screens that take longer to load.
 
----
+| Project | What I built |
+| --- | --- |
+| [SeaLegs](https://github.com/DAWNCR0W/SeaLegs) | A macOS overlay for games, built with Swift and Metal. It analyzes movement on the device to adjust how much it shades the edges of the screen. |
+| [A11yKit](https://github.com/DAWNCR0W/A11yKit) | A Swift library that checks VoiceOver, Dynamic Type, and color contrast and generates accessibility reports. |
+| [SwiftMicroInteractions](https://github.com/DAWNCR0W/SwiftMicroInteractions) | A Swift library for combining haptics, sound, and animation in response to actions such as tapping a button. |
+| [TermGlide](https://github.com/DAWNCR0W/TermGlide) | A terminal browser written in Rust that displays pages rendered by Chrome or Chromium. |
 
-## 🌟 Personal Projects
+## Apps and games
 
-### <img src="https://img.icons8.com/fluency/48/000000/light-on.png" width="24"/> Poit (AI Meal Plan App)
-- **Desc:** Full iOS app and backend development, automatic nutrient analysis, logging powered by ChatGPT-4o, SpringBoot/OAuth2/JWT, image parsing
+- **[BEAT FM](https://apps.apple.com/kr/app/beat-fm/id6846760130)** · iPhone and iPad — Time stops just before Bori, a cat DJ, goes live for the first time. Play through 34 tracks, then create and share your own rhythm charts.
+- **[Tamadochi](https://apps.apple.com/kr/app/%ED%83%80%EB%A7%88%EB%8F%84%EC%B9%98/id6812174530?mt=12)** · macOS — A tiny pixel pet lives beside your Dock while you work. Feed it, clean its room, and watch it grow.
+- **Poit** · iOS and Spring Boot — I built the iOS client and backend for an app that identifies food in meal photos and logs nutritional information for each item. [Android listing](https://play.google.com/store/apps/details?id=net.ifmain.poit.aos&hl=ko)
 
-### <img src="https://img.icons8.com/color/48/000000/pixel-art.png" width="22"/> Pixel World  
-- Multi-toolkits for image/pixel works, built with Python Flask, self-hosted  
-- <a href="https://pixel-world.ifmain.net"><img src="https://img.shields.io/badge/Pixel%20World-Go-green?style=flat-square"/></a>
+<details>
+<summary>Earlier projects</summary>
 
-### <img src="https://img.icons8.com/color/48/000000/clock--v2.png" width="22"/> TimeMain  
-- Accurate server time webservice for ticketing/sniping, Python Flask, self-managed  
-- <a href="https://time.ifmain.net"><img src="https://img.shields.io/badge/TimeMain-Go-blue?style=flat-square" /></a>
+- **Pixel World and [TimeMain](https://time.ifmain.net)** — Two Flask services I built and hosted, one for editing images and the other for checking a ticketing site’s server time.
+- **QRReader and Note Now** — Android apps for opening links from QR codes and taking notes or drawing over other apps.
+- **T-Messenger** — I led the team building a messenger for my school and wrote its networking module with Socket.IO.
 
-### <img src="https://img.icons8.com/color/48/000000/qr-code.png" width="22"/> QRReader  
-- QR code scan → web redirect, hands-on Google Play publishing
+</details>
 
-### <img src="https://img.icons8.com/color/48/000000/document--v1.png" width="22"/> Note Now  
-- Android overlay memo/draw app (Service/Overlay based UX)
+## Local language models
 
-### <img src="https://img.icons8.com/color/48/000000/chat.png" width="22"/> T-Messenger  
-- Socket.IO based internal school messenger, team leader and network module builder
+For [CrowQwen](https://huggingface.co/dawncr0w), I fine-tuned Qwen3.5 4B for Korean and English conversations, coding, and tool use. I tested tool calls again after converting the model to MLX for Apple Silicon and GGUF for llama.cpp.
 
----
+[Neural Weight Lab](https://github.com/DAWNCR0W/neural-weight-lab) lets you change a single weight and compare the model’s predictions. [dflasher](https://github.com/DAWNCR0W/dflasher) is an experimental tool for training and evaluating small draft models for speculative decoding.
 
-## 👨‍💻 Tech Stack
+## Previous roles
 
-<p align="center">
-  <img src="https://img.shields.io/badge/iOS-Swift-orange?style=for-the-badge&logo=swift"/>
-  <img src="https://img.shields.io/badge/iOS-ObjectiveC-0a192f?style=for-the-badge&logo=apple"/>
-  <img src="https://img.shields.io/badge/Android-Java-3DDC84?style=for-the-badge&logo=android"/>
-  <img src="https://img.shields.io/badge/Flutter-Dart-01579B?style=for-the-badge&logo=flutter"/>
-  <img src="https://img.shields.io/badge/Python-3766AB?style=for-the-badge&logo=python"/>
-  <img src="https://img.shields.io/badge/Flask-black?style=for-the-badge&logo=flask"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql"/>
-  <img src="https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker"/>
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus"/>
-  <img src="https://img.shields.io/badge/OAuth2-gray?style=for-the-badge&logo=oauth"/>
-  <img src="https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=jsonwebtokens"/>
-</p>
+| Company and product | My work |
+| --- | --- |
+| HanbitN · [Hanbit+](https://apps.apple.com/kr/app/%ED%95%9C%EB%B9%9B/id6758975480) | As a senior software engineer, I launched HanbitN’s first mobile app with React Native and Expo. I set up app signing, EAS Build, and distribution to QA testers through Firebase App Distribution. |
+| AIM | As Client Lead, I built investment and contract features for AIM Global in Flutter, established code review guidelines, and fixed crashes on [iOS](https://apps.apple.com/kr/app/%EC%83%81%EC%9C%84-1-%EC%9E%90%EC%82%B0%EA%B4%80%EB%A6%AC-aim/id1054938992) and [Android](https://play.google.com/store/apps/details?id=co.getaim.android). |
+| STEALIEN · [AppSuit Premium](https://stealien.com/products/appsuit/premium) | I developed mobile security SDKs on the AppSuit iOS team. I built a shared C++ core for multiple operating systems and made it available to Objective-C and Swift apps. |
+| WIJU · Noljang | I led iOS development and redesigned navigation between native and web screens in the shopping app. I built Swift apps for vendors, couriers, and market staff and added Bluetooth printing. |
+| Onemoa System · SaveZone and OnemoaPoint | I built video rewards on iOS and Android, integrated sign-in and payments in Flutter, and added real-time alerts and automatic updates to an Electron order management app. |
+| NUUA · [TripAI](https://play.google.com/store/apps/details?id=net.nuua.tripai) and [Korea Tour](https://apps.apple.com/us/app/korea-tour-offline-map-metro/id897942673) | I wrote an offline transit routing algorithm in Objective-C and added offline maps based on OpenStreetMap and multilingual support to travel apps for Korea and Japan. |
 
----
+## Patents and awards
 
-## 🎓 Education
+I co-invented a method for generating a virtual security keypad. It is patented in [South Korea (10-2587115)](https://patents.google.com/patent/KR102587115B1/en) and [Japan (7554422)](https://patents.google.com/patent/JP7554422B1/en).
 
-- Academic Credit Bank System (Korea, B.S. Computer Science, 2024.12)
-- Daegu Software Meister High School (Software Dev., 2019)
+- **Grand Prize, 2017 Smart Tourism App Development Competition** · Korea Tourism Organization President’s Award — I developed the Android app and its networking module for [newPication](https://www.newsis.com/view/NISX20171129_0000161849) with Team NIDEA.
+- **Bronze, 3rd Global Innovator Festa Makerthon (2017)** · Daegu Digital Industry Promotion Agency Director’s Award — I worked on the Android app for an Azure-based emergency patient transport system.
+- **Unity Korea Award, ABLETHON 2017** — My team developed a mobile app for people with visual impairments.
 
----
+## Education and credentials
 
-## 🏆 Awards, Patent & Certification
-
-| 🥇 Award                                | Host/Description                              | Year  |
-|----------------------------------------|-----------------------------------------------|-------|
-| Grand Prize, Daegu Digital Industry Promotion  | MakerThon, emergency dispatch system          | 2017  |
-| President Award, Korea Tourism Organization   | Smart tourism app, Korea trip guide           | 2017  |
-| Governor Award, Unity Korea                   | Ablethon DANUON, quiz game for the blind      | 2017  |
-
-- **Method and apparatus for generating a virtual security keypad using random numbers based on noise**  
-  (*노이즈 기반의 난수를 이용하여 가상 보안 키패드를 생성하는 방법 및 장치*, patent registered in Korea & Japan)
-- Information Processing Engineer (2024.06)
-- Getting Started with Google Kubernetes Engine
-
----
-
-## 💬 Education & Lectures
-- Special Android (Java/Kotlin) app development class, Daegu SW Meister High School (2019)
-
----
-
-## 📈 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=DAWNCR0W&theme=tokyonight&hide_border=true"/>
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DAWNCR0W&layout=compact&theme=tokyonight"/>
-</p>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a1c4fd,100:a1c4fd&height=100&section=footer" />
-</div>
+- **Bachelor’s degree in Computer Engineering** · Earned through Korea’s [Bachelor’s Degree Examination for Self-Education](https://bdes.nile.or.kr/nile/info/nInfo5_1.do) (BDES), administered by the National Institute for Lifelong Education.
+- **Daegu Software Meister High School** · Software Development. I returned in 2019 to teach a guest class on Android development with Java and Kotlin.
+- **Engineer Information Processing** · HRD Korea, June 2024
+- **Getting Started with Google Kubernetes Engine** · Course completed in August 2019

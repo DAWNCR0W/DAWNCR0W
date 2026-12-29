@@ -1,127 +1,75 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a1c4fd,100:a1c4fd&height=200&section=header&text=Donghyeok%20Seo&fontSize=50&fontAlignY=40&desc=All-Round%20Mobile%20%7C%20Security%20%7C%20Server&descSize=25" />
-</div>
+[프로필 홈](https://github.com/DAWNCR0W) · **한국어** · [English](./README.en.md) · [LinkedIn](https://www.linkedin.com/in/donghyeok-seo/) · [Hugging Face](https://huggingface.co/dawncr0w)
 
-<h1 align="center">👋 안녕하세요, 서동혁입니다!</h1>
-<p align="center">
-  iOS를 중심으로 모바일, 서버, 보안까지 두루 경험한 올라운더 개발자입니다.<br>
-  최고의 사용자 경험과 기술적 완성도를 꿈꿉니다.
-</p>
+# 서동혁
 
----
+**[모빌리전트](https://mobiligent.io/) AI Lab · 대리** · 2026년 11월 – 현재
 
-<p align="center">
-  <a href="https://github.com/DAWNCR0W"><img src="https://img.shields.io/badge/GitHub-DAWNCR0W-181717?style=for-the-badge&logo=github" /></a>
-  <a href="https://www.linkedin.com/in/donghyeok-seo"><img src="https://img.shields.io/badge/LinkedIn-donghyeokseo-0A66C2?style=for-the-badge&logo=linkedin" /></a>
-  <img src="https://komarev.com/ghpvc/?username=DAWNCR0W&color=blue&style=flat-square&label=profile+views"/>
-</p>
+iOS를 중심으로 모바일 앱을 개발합니다. 인터넷이 끊겨도 길을 찾을 수 있는 여행 앱부터 전통시장 점주가 주문서를 출력하는 앱까지, 사람들이 실제로 앱을 쓰는 환경에 맞춰 기능을 만들어 왔습니다.
 
----
+요즘은 AI 에이전트가 문서를 편집하고 앱 화면을 직접 조작할 수 있도록 돕는 도구를 만듭니다. **ByteRove**라는 이름으로 iPhone, iPad, Mac용 게임도 출시했습니다.
 
-## 🏢 회사 프로젝트
+## 오픈소스
 
-### <img src="https://img.icons8.com/color/48/000000/apple-app-store--v2.png" width="24"/> AIM (에임) ― 자산관리 앱
-- **역할:** Client Lead
-- **설명:** iOS/Android 자산관리 앱(상위 1위 자산관리, 실제 서비스 운영/개발 리딩)
-- [Google Play](https://play.google.com/store/apps/details?id=co.getaim.android&hl=ko&pli=1) / [App Store](https://apps.apple.com/kr/app/%EC%83%81%EC%9C%84-1-%EC%9E%90%EC%82%B0%EA%B4%80%EB%A6%AC-aim/id1054938992)
+### [AFFiNE MCP Server](https://github.com/DAWNCR0W/affine-mcp-server)
 
-### <img src="https://img.icons8.com/color/48/000000/lock-2.png" width="24"/> AppSuit Premium (STEALIEN)
-- iOS 보안 솔루션(SDK), 암복호화, 매크로 방지, Jenkins CI/CD, 멀티플랫폼
+AI 도구를 AFFiNE Cloud와 직접 호스팅한 AFFiNE에 연결하는 커뮤니티 MCP 서버를 개발하고 유지보수합니다. 문서와 데이터베이스를 검색하고, 편집할 내용을 미리 확인한 뒤 반영할 수 있습니다. 사용자가 제보한 문제를 함께 재현하고 [릴리스 노트](https://github.com/DAWNCR0W/affine-mcp-server/releases)에 수정 내용과 확인 방법을 남깁니다.
 
-### <img src="https://img.icons8.com/color/48/000000/shop.png" width="24"/> 놀러와요 시장 (WIJU)
-- **역할:** iOS 앱 전체 개발 총괄 (Objective-C, Swift)
+2026년 11월 28일부터 12월 27일까지 [npm 다운로드 7,216회](https://api.npmjs.org/downloads/point/2026-11-28:2026-12-27/affine-mcp-server)를 기록했습니다.
 
-### <img src="https://img.icons8.com/color/48/000000/web.png" width="24"/> Savezone, OnemoaPoint (원모아시스템)
-- iOS/Android/Flutter/Electron, 결제/소켓/서버/DB 등 연동
+### [iOS Simulator MCP](https://github.com/DAWNCR0W/ios-simulator-mcp)
 
-### <img src="https://img.icons8.com/color/48/000000/around-the-globe.png" width="24"/> TripAI, 한/일여행 (NUUA)
-- iOS/Android, 오프라인 길찾기, 지도 최적화, 다국어 지원
+macOS 접근성 API와 `simctl`을 연결한 Python 서버입니다. AI 에이전트가 iOS 시뮬레이터의 화면 구조를 읽고 버튼을 누르거나 텍스트를 입력할 수 있습니다. 화면 전환 속도가 달라도 테스트가 동작하도록 특정 요소가 나타날 때까지 기다리고 상태를 확인하는 기능을 넣었습니다.
 
----
+| 프로젝트 | 구현한 기능 |
+| --- | --- |
+| [SeaLegs](https://github.com/DAWNCR0W/SeaLegs) | Swift와 Metal로 만든 macOS 게임 오버레이입니다. 기기에서 화면 움직임을 분석해 가장자리 음영을 조절합니다. |
+| [A11yKit](https://github.com/DAWNCR0W/A11yKit) | VoiceOver, Dynamic Type, 색상 대비를 점검하고 접근성 보고서를 만드는 Swift 라이브러리입니다. |
+| [SwiftMicroInteractions](https://github.com/DAWNCR0W/SwiftMicroInteractions) | 버튼을 누르는 등의 동작에 햅틱, 소리, 애니메이션을 함께 적용하는 Swift 라이브러리입니다. |
+| [TermGlide](https://github.com/DAWNCR0W/TermGlide) | Chrome이나 Chromium이 렌더링한 웹페이지를 터미널에 표시하는 Rust 브라우저입니다. |
 
-## 🌟 개인 프로젝트
+## 앱과 게임
 
-### <img src="https://img.icons8.com/fluency/48/000000/light-on.png" width="24"/> Poit (AI 식단 관리 앱)
-- **설명:** ChatGPT-4o 기반 자동 영양분 분석/기록, iOS 전 개발, SpringBoot/OAuth2/JWT, 사진 기반 기록
+- **[BEAT FM](https://apps.apple.com/kr/app/beat-fm/id6846760130)** · iPhone, iPad — 첫 생방송 직전 시간이 멈춰 버린 고양이 DJ 보리의 이야기입니다. 34곡을 연주하고, 나만의 채보를 만들어 공유할 수 있습니다.
+- **[타마도치](https://apps.apple.com/kr/app/%ED%83%80%EB%A7%88%EB%8F%84%EC%B9%98/id6812174530?mt=12)** · macOS — 일하는 동안 Dock 옆에 머무는 작은 픽셀 반려동물입니다. 밥을 주고 방을 청소하며 자라는 모습을 지켜볼 수 있습니다.
+- **포잇(Poit)** · iOS, Spring Boot — 식사 사진에서 음식별 영양 정보를 분석하고 기록하는 앱의 iOS 클라이언트와 백엔드를 개발했습니다. [Android 배포 페이지](https://play.google.com/store/apps/details?id=net.ifmain.poit.aos&hl=ko)
 
-### <img src="https://img.icons8.com/color/48/000000/pixel-art.png" width="22"/> Pixel World  
-- **설명:** 이미지/픽셀 도구 모음 웹서비스, Python Flask, 직접 호스팅  
-- <a href="https://pixel-world.ifmain.net"><img src="https://img.shields.io/badge/Pixel%20World-Go-green?style=flat-square"/></a>
+<details>
+<summary>이전에 만든 작은 프로젝트</summary>
 
-### <img src="https://img.icons8.com/color/48/000000/clock--v2.png" width="22"/> 타임메인 (TimeMain)  
-- **설명:** 티켓팅 서버시간 조회용 웹서비스, Python Flask, 직접 호스팅  
-- <a href="https://time.ifmain.net"><img src="https://img.shields.io/badge/TimeMain-Go-blue?style=flat-square" /></a>
+- **Pixel World · [타임메인](https://time.ifmain.net)** — 이미지 편집 도구 모음과 티켓 예매를 위한 서버 시간 조회 서비스를 Flask로 개발하고 직접 호스팅했습니다.
+- **QRReader · Note Now** — QR 코드의 링크를 여는 앱과 다른 앱 위에 메모하거나 그림을 그릴 수 있는 Android 앱을 만들었습니다.
+- **T-Messenger** — 교내 메신저 개발팀을 이끌고 Socket.IO 기반 통신 모듈을 구현했습니다.
 
-### <img src="https://img.icons8.com/color/48/000000/qr-code.png" width="22"/> QRReader  
-- **설명:** QR코드 인식 → 웹 이동, Google Play 등록 경험
+</details>
 
-### <img src="https://img.icons8.com/color/48/000000/document--v1.png" width="22"/> Note Now  
-- **설명:** Android 오버레이 메모/그리기 앱 (Service/Overlay)
+## 로컬 언어 모델
 
-### <img src="https://img.icons8.com/color/48/000000/chat.png" width="22"/> T-Messenger  
-- **설명:** Socket.IO 기반 학교 내부 메신저, 팀장 경험 및 네트워크 모듈 자체 개발
+[CrowQwen](https://huggingface.co/dawncr0w)을 만들면서 Qwen3.5 4B를 한국어·영어 대화, 코드 작성, 도구 호출에 맞춰 미세 조정했습니다. Apple Silicon용 MLX와 llama.cpp용 GGUF 형식으로 변환한 뒤에도 도구 호출이 작동하는지 점검했습니다.
 
----
+[Neural Weight Lab](https://github.com/DAWNCR0W/neural-weight-lab)에서는 가중치 하나를 바꿔 모델의 예측이 어떻게 달라지는지 비교할 수 있습니다. [dflasher](https://github.com/DAWNCR0W/dflasher)는 추론 속도를 높이기 위해 다음 토큰을 미리 제안하는 소형 모델을 학습하고 평가하는 실험용 도구입니다.
 
-## 👨‍💻 기술 스택
+## 이전 경력
 
-<p align="center">
-  <img src="https://img.shields.io/badge/iOS-Swift-orange?style=for-the-badge&logo=swift"/>
-  <img src="https://img.shields.io/badge/iOS-ObjectiveC-0a192f?style=for-the-badge&logo=apple"/>
-  <img src="https://img.shields.io/badge/Android-Java-3DDC84?style=for-the-badge&logo=android"/>
-  <img src="https://img.shields.io/badge/Flutter-Dart-01579B?style=for-the-badge&logo=flutter"/>
-  <img src="https://img.shields.io/badge/Python-3766AB?style=for-the-badge&logo=python"/>
-  <img src="https://img.shields.io/badge/Flask-black?style=for-the-badge&logo=flask"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql"/>
-  <img src="https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker"/>
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus"/>
-  <img src="https://img.shields.io/badge/OAuth2-gray?style=for-the-badge&logo=oauth"/>
-  <img src="https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=jsonwebtokens"/>
-</p>
+| 회사 · 제품 | 맡은 일 |
+| --- | --- |
+| 한빛앤 · [한빛+](https://apps.apple.com/kr/app/%ED%95%9C%EB%B9%9B/id6758975480) | 한빛앤에서 선임 소프트웨어 엔지니어로 일하며 React Native와 Expo로 첫 모바일 앱을 출시했습니다. 앱 서명과 EAS 빌드를 구성하고 Firebase App Distribution으로 QA용 앱을 배포하는 절차를 마련했습니다. |
+| 에임 · AIM | Client Lead로 Flutter 기반 AIM Global의 투자·계약 기능을 개발하고 코드 리뷰 기준을 정리했습니다. [iOS](https://apps.apple.com/kr/app/%EC%83%81%EC%9C%84-1-%EC%9E%90%EC%82%B0%EA%B4%80%EB%A6%AC-aim/id1054938992)와 [Android](https://play.google.com/store/apps/details?id=co.getaim.android) 앱의 비정상 종료 원인을 분석하고 수정했습니다. |
+| 스틸리언 · [AppSuit Premium](https://stealien.com/products/appsuit/premium) | 앱수트 iOS 팀에서 모바일 보안 SDK를 개발했습니다. 여러 운영체제에서 함께 쓰는 C++ 코어를 만들고 Objective-C와 Swift 앱에서 사용할 수 있도록 연결했습니다. |
+| 위주 · 놀러와요 시장 | iOS 개발을 총괄했습니다. 사용자 앱의 네이티브 화면과 웹 화면 사이의 전환을 재설계하고, Swift로 점주·배달·크루 앱과 Bluetooth 프린터 출력 기능을 개발했습니다. |
+| 원모아시스템 · SaveZone, OnemoaPoint | iOS·Android 앱에 영상 시청 리워드를 구현하고 Flutter 앱에 로그인과 결제를 연동했습니다. Electron 주문 관리 앱의 실시간 알림과 자동 업데이트도 개발했습니다. |
+| 누아 · [TripAI](https://play.google.com/store/apps/details?id=net.nuua.tripai), [Korea Tour](https://apps.apple.com/us/app/korea-tour-offline-map-metro/id897942673) | 네트워크 없이도 대중교통 경로를 계산하는 알고리즘을 Objective-C로 개발했습니다. 한국·일본 여행 앱에 OpenStreetMap 기반 오프라인 지도와 다국어 지원을 구현했습니다. |
 
----
+## 특허와 수상
 
-## 🎓 학력
+가상 보안 키패드 기술을 공동발명했습니다. 같은 발명이 [대한민국 제10-2587115호](https://patents.google.com/patent/KR102587115B1/ko)와 [일본 제7554422호](https://patents.google.com/patent/JP7554422B1/ja)로 등록됐습니다.
 
-- 국가평생교육진흥원 독학사 (컴퓨터공학 학사, 2024.12)
-- 대구소프트웨어마이스터고등학교 (소프트웨어개발과, 2019)
+- **2017 스마트관광 앱개발 공모전 대상 · 한국관광공사 사장상** — 나이디어(NIDEA) 팀에서 [뉴픽케이션](https://www.newsis.com/view/NISX20171129_0000161849)의 Android 앱과 서버 통신 모듈을 개발했습니다.
+- **2017 제3회 글로벌 이노베이터 페스타 메이커톤 동상 · 대구디지털산업진흥원장상** — Azure 기반 응급환자 이송 지원 시스템의 Android 앱 개발에 참여했습니다.
+- **2017 ABLETHON 유니티 코리아상** — 시각장애인을 위한 모바일 앱을 팀으로 개발했습니다.
 
----
+## 학력과 교육
 
-## 🏆 수상 & 특허 & 인증
-
-| 🥇 수상                                   | 설명/주최                                   | 연도  |
-|------------------------------------------|--------------------------------------------|-------|
-| 대구디지털산업진흥원장상                 | MakerThon, AOS 응급환자 배치 시스템         | 2017  |
-| 한국관광공사 사장상                      | 스마트관광 앱공모전, 국내여행 앱 개발        | 2017  |
-| 유니티 한국지사장상                      | Ablethon DANUON 시각장애인 퀴즈게임          | 2017  |
-
-- **노이즈 기반의 난수를 이용하여 가상 보안 키패드를 생성하는 방법 및 장치**  
-  _Method and apparatus for generating a virtual security keypad using random numbers based on noise_  
-  대한민국·일본 특허 등록
-- 정보처리기사 (2024.06)
-- Getting Started with Google Kubernetes Engine
-
----
-
-## 💬 교육/강의 활동
-
-- 대구SW고 Java/Kotlin 안드로이드 앱 개발 특강 (2019)
-
----
-
-## 📈 GitHub 활동
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=DAWNCR0W&theme=tokyonight&hide_border=true"/>
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DAWNCR0W&layout=compact&theme=tokyonight"/>
-</p>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a1c4fd,100:a1c4fd&height=100&section=footer" />
-</div>
+- **컴퓨터공학 학사** · 국가평생교육진흥원 [독학학위제](https://bdes.nile.or.kr/nile/exam/nExam2_1.do)
+- **대구소프트웨어마이스터고등학교** · 소프트웨어개발과 졸업. 2019년 모교에서 Java와 Kotlin을 활용한 Android 앱 개발 특강을 진행했습니다.
+- **정보처리기사** · 한국산업인력공단, 2024년 6월
+- **Getting Started with Google Kubernetes Engine** · 2019년 8월 과정 수료
