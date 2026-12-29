@@ -2,9 +2,9 @@
 
 # Donghyeok Seo
 
-**[Mobiligent](https://mobiligent.io/) AI Lab · Mobile Engineer (대리)** · November 2026 – present
+**[Mobiligent](https://mobiligent.io/) AI Lab · 대리 (Daeri)** · November 2026 – present
 
-I work primarily on iOS. I’ve written routing software for travelers without a network connection and built apps that let market vendors print orders over Bluetooth.
+My background is in iOS development. I’ve written routing software for travelers without a network connection and built apps that let market vendors print orders over Bluetooth.
 
 These days I build tools that let AI agents edit documents and interact with apps. I also publish games for iPhone, iPad, and Mac as **ByteRove**.
 
